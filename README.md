@@ -5,7 +5,8 @@ Assumptions made -
 Test device will be iOS 17 and up.
 
 Known limitations, if any - 
-Utilised JSON instead of REST API, as unknown reliability on the public mock API.
-SF symbols utilised will be version dependent not any higher than iOS 17.
+
+1. Utilised JSON instead of REST API, as unknown reliability on the public mock API.
+2. SF symbols utilised will be version dependent not any higher than iOS 17.
 
 
